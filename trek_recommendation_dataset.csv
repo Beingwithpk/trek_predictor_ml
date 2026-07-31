@@ -1,0 +1,509 @@
+trek_id,trek_name,region,season,trek_distance_km,max_altitude_m,duration_days,difficulty_level,age,bmi,health_condition,fitness_level,resting_heart_rate,prior_experience_years,group_size,weather_forecast,guide_hired,budget_inr,recommended
+1,Dzukou Valley,Northeast (Nagaland-Manipur),Summer,13.3,2796,1,Moderate,25,26.9,Average,Medium,56.0,3.6,8,Foggy,Yes,11714.0,Yes
+2,Rajmachi,Western Ghats (Maharashtra),Monsoon,17.2,872,2,Easy,30,24.9,Average,Medium,63.0,2.3,4,Windy,No,9430.0,Yes
+3,Dzukou Valley,Northeast (Nagaland-Manipur),Autumn,12.6,2512,2,Moderate,35,19.8,Average,High,61.0,3.9,8,Clear,Yes,6800.0,Yes
+4,Nag Tibba,Uttarakhand Himalayas,Monsoon,12.0,2761,1,Easy,33,27.1,Average,High,76.0,0.8,11,Clear,Yes,13251.0,Yes
+5,Goecha La,Sikkim Himalayas,Autumn,96.8,5631,12,Difficult,38,22.8,Good,Medium,83.0,7.5,11,Rainy,Yes,23277.0,Yes
+6,Har Ki Dun,Uttarakhand Himalayas,Autumn,36.1,3579,4,Moderate,41,19.5,Good,Low,65.0,3.0,7,Clear,Yes,15544.0,Yes
+7,Valley of Flowers,Uttarakhand Himalayas,Summer,29.5,3998,4,Easy,35,17.5,Good,Low,84.0,0.2,6,Clear,No,11377.0,Yes
+8,Sandakphu,West Bengal Himalayas,Summer,37.1,3827,5,Moderate,16,,Poor,High,72.0,1.6,13,Rainy,Yes,8315.0,Yes
+9,Pin Parvati Pass,Himachal Himalayas,Monsoon,88.5,5511,10,Extreme,31,21.4,Poor,Medium,61.0,0.3,7,Clear,Yes,,No
+10,Har Ki Dun,Uttarakhand Himalayas,Spring,55.3,3546,6,Moderate,41,23.4,Average,Medium,89.0,2.4,4,Rainy,No,13840.0,No
+11,Nag Tibba,Uttarakhand Himalayas,Spring,17.9,3078,2,Easy,21,27.1,Poor,Low,70.0,2.3,9,Clear,Yes,10818.0,Yes
+12,Markha Valley,Ladakh Himalayas,Monsoon,77.3,4965,9,Difficult,39,29.8,Poor,High,71.0,4.3,6,,Yes,20970.0,No
+13,Goecha La,Sikkim Himalayas,Winter,88.6,4996,12,Difficult,37,24.1,Average,Low,64.0,0.6,7,Windy,Yes,18117.0,No
+14,Roopkund,Uttarakhand Himalayas,Autumn,53.8,5046,7,Difficult,12,24.1,Poor,High,81.0,1.8,10,,Yes,17613.0,No
+15,Dzukou Valley,Northeast (Nagaland-Manipur),Monsoon,16.4,2551,2,Moderate,31,15.3,Average,High,75.0,0.5,9,Clear,Yes,10533.0,Yes
+16,Bhrigu Lake,Himachal Himalayas,Winter,15.1,4657,2,Moderate,32,30.4,Good,Medium,53.0,2.1,10,Windy,Yes,9452.0,Yes
+17,Valley of Flowers,Uttarakhand Himalayas,Autumn,39.8,3660,6,Easy,14,,Average,Medium,71.0,1.8,8,Snowy,Yes,15108.0,Yes
+18,Bhrigu Lake,Himachal Himalayas,Monsoon,18.0,4105,2,Moderate,12,24.4,Poor,High,70.0,2.4,6,Windy,Yes,11662.0,Yes
+19,Bhrigu Lake,Himachal Himalayas,Summer,17.6,4372,3,Moderate,36,26.5,Poor,Medium,77.0,5.7,6,Foggy,Yes,9429.0,Yes
+20,Kudremukh,Western Ghats (Karnataka),Summer,18.3,1642,3,Moderate,12,18.9,Poor,High,72.0,3.3,7,Windy,No,9371.0,Yes
+21,Valley of Flowers,Uttarakhand Himalayas,Monsoon,35.5,3661,5,Easy,25,25.0,Average,Medium,81.0,0.3,6,Clear,No,12225.0,Yes
+22,Bhrigu Lake,Himachal Himalayas,Summer,21.4,4078,2,Moderate,44,28.0,Average,High,83.0,0.2,10,Rainy,Yes,11334.0,Yes
+23,Sandakphu,West Bengal Himalayas,Monsoon,28.2,3823,3,Moderate,17,20.5,Poor,Low,80.0,0.2,7,Rainy,No,10805.0,No
+24,Nag Tibba,Uttarakhand Himalayas,Summer,17.6,3242,3,Easy,28,21.1,Poor,Low,89.0,2.7,6,Rainy,Yes,15126.0,Yes
+25,Kang Yatse,Ladakh Himalayas,Autumn,70.1,6122,7,Extreme,37,18.5,Poor,Low,76.0,2.8,5,Snowy,Yes,17289.0,No
+26,Bhrigu Lake,Himachal Himalayas,Winter,16.7,3908,2,Moderate,32,,Poor,High,66.0,0.3,8,Rainy,No,8445.0,Yes
+27,Dzukou Valley,Northeast (Nagaland-Manipur),Autumn,15.3,2387,2,Moderate,35,19.0,Average,High,51.0,1.7,7,Clear,No,9989.0,Yes
+28,Bhrigu Lake,Himachal Himalayas,Winter,19.7,3988,3,Moderate,15,21.6,Average,Low,66.0,1.3,7,Clear,Yes,14216.0,Yes
+29,Everest Base Camp (India route prep),Nepal Himalayas,Summer,127.0,6177,18,Extreme,26,20.6,Poor,High,71.0,5.0,7,Clear,Yes,26391.0,Yes
+30,Kedarkantha,Uttarakhand Himalayas,Winter,18.8,4092,2,Moderate,32,26.8,Poor,High,55.0,0.8,7,Windy,Yes,3645.0,Yes
+31,Triund,Himachal Himalayas,Monsoon,9.7,3176,1,Easy,30,22.9,Poor,Low,,2.1,10,Clear,Yes,9130.0,No
+32,Roopkund,Uttarakhand Himalayas,Summer,51.9,4886,7,Difficult,38,20.8,Poor,Low,73.0,2.5,7,Foggy,Yes,18443.0,No
+33,Har Ki Dun,Uttarakhand Himalayas,Monsoon,44.8,3617,6,Moderate,30,23.7,Average,Medium,83.0,,3,Snowy,Yes,16624.0,No
+34,Kudremukh,Western Ghats (Karnataka),Spring,24.2,1923,3,Moderate,54,30.0,Poor,Low,82.0,0.7,5,Windy,Yes,10422.0,Yes
+35,Tadiandamol,Western Ghats (Karnataka),Autumn,13.0,1739,1,Easy,50,23.8,,Low,78.0,1.0,4,Foggy,Yes,10913.0,Yes
+36,Roopkund,Uttarakhand Himalayas,Summer,49.1,4791,7,Difficult,35,25.8,Poor,High,62.0,3.8,8,Clear,Yes,18667.0,No
+37,Pin Parvati Pass,Himachal Himalayas,Winter,115.5,5410,18,Extreme,20,21.6,Average,Medium,63.0,2.7,8,Snowy,Yes,25183.0,No
+38,Kedarkantha,Uttarakhand Himalayas,Autumn,20.4,4108,3,Moderate,26,23.6,,Medium,79.0,1.6,6,Clear,Yes,10078.0,Yes
+39,Dzukou Valley,Northeast (Nagaland-Manipur),Winter,15.9,2682,2,Moderate,44,26.4,Poor,High,66.0,0.4,8,Clear,No,9562.0,Yes
+40,Chadar Trek,Ladakh Himalayas,Summer,54.8,3390,6,Extreme,37,22.4,Poor,Medium,73.0,2.5,5,Rainy,Yes,16433.0,No
+41,Har Ki Dun,Uttarakhand Himalayas,Monsoon,38.1,3469,4,Moderate,27,22.7,Poor,Low,86.0,4.6,8,Rainy,No,14527.0,Yes
+42,Kedarkantha,Uttarakhand Himalayas,Winter,21.6,3556,2,Moderate,14,24.6,Poor,Medium,63.0,0.5,6,Rainy,No,13892.0,No
+43,Triund,Himachal Himalayas,Summer,9.2,2951,1,Easy,30,25.1,Poor,Medium,79.0,1.1,6,Rainy,No,8542.0,Yes
+44,Everest Base Camp (India route prep),Nepal Himalayas,Monsoon,151.1,5049,19,Extreme,41,22.4,Average,High,59.0,1.4,8,Snowy,Yes,25497.0,No
+45,Roopkund,Uttarakhand Himalayas,Autumn,42.5,5530,7,Difficult,54,24.5,Poor,Low,59.0,1.9,6,Clear,Yes,18926.0,No
+46,Sandakphu,West Bengal Himalayas,Winter,31.1,3495,4,Moderate,18,22.9,Poor,Medium,67.0,1.0,8,Clear,No,7967.0,Yes
+47,Hampta Pass,Himachal Himalayas,Summer,24.2,4229,2,Moderate,38,21.5,Average,Medium,62.0,7.2,5,Clear,Yes,8809.0,Yes
+48,Tadiandamol,Western Ghats (Karnataka),Autumn,10.1,1737,2,Easy,34,19.0,Poor,High,79.0,2.4,7,Clear,Yes,8078.0,Yes
+49,Bhrigu Lake,Himachal Himalayas,Winter,18.9,4197,3,Moderate,33,24.4,Good,High,76.0,,5,Windy,Yes,11260.0,Yes
+50,Roopkund,Uttarakhand Himalayas,Spring,52.6,5030,6,Difficult,36,16.4,Average,Low,84.0,,9,Snowy,Yes,21871.0,No
+51,Chadar Trek,Ladakh Himalayas,Summer,65.1,3311,9,Extreme,32,21.0,Poor,High,66.0,3.9,9,Clear,No,15233.0,Yes
+52,Valley of Flowers,Uttarakhand Himalayas,Winter,36.3,3725,4,Easy,41,24.2,Average,Medium,67.0,1.1,4,Snowy,Yes,17883.0,Yes
+53,Chadar Trek,Ladakh Himalayas,Winter,54.1,3445,8,Extreme,27,22.3,Poor,High,74.0,,5,Clear,No,15853.0,Yes
+54,Chadar Trek,Ladakh Himalayas,Winter,68.3,3640,9,Extreme,28,28.5,Average,High,62.0,0.5,9,Clear,No,21268.0,Yes
+55,Hampta Pass,Himachal Himalayas,Summer,25.7,4510,3,Moderate,20,25.7,Poor,Medium,80.0,0.1,4,Clear,Yes,12550.0,No
+56,Everest Base Camp (India route prep),Nepal Himalayas,Winter,117.9,5209,16,Extreme,38,22.5,Average,High,59.0,2.5,8,Snowy,Yes,23042.0,Yes
+57,Dzukou Valley,Northeast (Nagaland-Manipur),Summer,13.4,2379,2,Moderate,15,24.7,Poor,Low,65.0,1.8,3,Snowy,Yes,9261.0,No
+58,Chadar Trek,Ladakh Himalayas,Autumn,63.0,3513,10,Extreme,13,20.3,Average,High,73.0,1.5,3,Clear,No,14665.0,Yes
+59,Valley of Flowers,Uttarakhand Himalayas,Spring,38.0,3575,5,Easy,33,23.3,Good,Low,59.0,0.7,5,Snowy,Yes,13009.0,Yes
+60,Hampta Pass,Himachal Himalayas,Winter,22.8,4430,4,Moderate,16,20.6,Good,High,84.0,2.1,8,Windy,No,11295.0,Yes
+61,Dzukou Valley,Northeast (Nagaland-Manipur),Summer,15.2,2375,2,Moderate,22,21.3,Average,High,53.0,0.8,8,Clear,Yes,10299.0,Yes
+62,Chadar Trek,Ladakh Himalayas,Spring,55.5,3374,7,Extreme,51,21.7,Poor,High,70.0,0.4,5,Clear,Yes,18268.0,No
+63,Kedarkantha,Uttarakhand Himalayas,Summer,22.5,3784,3,Moderate,38,23.6,Average,High,57.0,0.5,6,Clear,Yes,9605.0,Yes
+64,Everest Base Camp (India route prep),Nepal Himalayas,Summer,119.1,5430,16,Extreme,20,17.6,Good,High,78.0,0.9,7,Rainy,Yes,25866.0,Yes
+65,Tadiandamol,Western Ghats (Karnataka),Summer,13.0,1842,2,Easy,34,21.0,Poor,Medium,76.0,0.0,7,Foggy,No,16001.0,No
+66,Tadiandamol,Western Ghats (Karnataka),Summer,14.0,1782,2,Easy,15,26.5,Good,Medium,72.0,0.5,4,Snowy,Yes,10969.0,Yes
+67,Har Ki Dun,Uttarakhand Himalayas,Summer,39.5,3752,6,Moderate,49,28.2,Poor,Low,77.0,1.6,10,Windy,Yes,14203.0,No
+68,Nag Tibba,Uttarakhand Himalayas,Monsoon,15.1,2696,2,Easy,33,20.5,Poor,High,79.0,2.2,13,Foggy,Yes,,Yes
+69,Sandakphu,West Bengal Himalayas,Spring,34.5,3777,4,Moderate,49,27.2,Average,Medium,90.0,1.1,5,Snowy,Yes,6367.0,Yes
+70,Pin Parvati Pass,Himachal Himalayas,Autumn,113.9,5402,15,Extreme,37,20.6,Poor,Medium,78.0,6.8,6,Rainy,Yes,22499.0,No
+71,Kalsubai,Western Ghats (Maharashtra),Autumn,7.0,1589,1,Easy,40,21.4,Poor,Medium,74.0,4.3,9,Snowy,No,9698.0,Yes
+72,Kedarkantha,Uttarakhand Himalayas,Summer,21.3,3759,3,Moderate,12,20.1,Poor,Low,66.0,0.2,8,Rainy,No,14578.0,No
+73,Har Ki Dun,Uttarakhand Himalayas,Autumn,40.2,3619,5,Moderate,28,21.9,Average,Medium,65.0,0.8,7,Clear,No,15516.0,Yes
+74,Kedarkantha,Uttarakhand Himalayas,Winter,21.7,4179,3,Moderate,21,17.6,Poor,Medium,68.0,3.7,7,Windy,Yes,14807.0,Yes
+75,Har Ki Dun,Uttarakhand Himalayas,Winter,47.9,3418,8,Moderate,16,20.1,Poor,Low,75.0,,4,Snowy,Yes,7196.0,No
+76,Kedarkantha,Uttarakhand Himalayas,Monsoon,20.0,4112,2,Moderate,23,23.4,Poor,High,79.0,2.6,9,Clear,Yes,12648.0,Yes
+77,Bhrigu Lake,Himachal Himalayas,Summer,19.4,4088,2,Moderate,30,22.2,Average,Low,70.0,0.9,6,Rainy,Yes,6013.0,Yes
+78,Har Ki Dun,Uttarakhand Himalayas,Winter,33.7,3749,4,Moderate,40,19.6,Poor,High,78.0,2.4,7,Rainy,Yes,13048.0,Yes
+79,Triund,Himachal Himalayas,Summer,8.5,2593,1,Easy,30,24.7,Average,Low,66.0,1.3,9,Foggy,No,9781.0,Yes
+80,Nag Tibba,Uttarakhand Himalayas,Summer,17.7,2937,2,Easy,30,29.9,Average,High,65.0,1.9,3,Snowy,Yes,6095.0,Yes
+81,Sandakphu,West Bengal Himalayas,Autumn,33.6,3730,5,Moderate,30,24.6,Poor,Low,70.0,1.7,6,Snowy,Yes,7573.0,No
+82,Kang Yatse,Ladakh Himalayas,Winter,60.5,5457,10,Extreme,28,16.2,Poor,Medium,89.0,0.5,8,Snowy,Yes,17111.0,No
+83,Triund,Himachal Himalayas,Autumn,11.2,3015,2,Easy,17,23.2,Average,Medium,89.0,0.8,8,Snowy,No,6051.0,Yes
+84,Goecha La,Sikkim Himalayas,Monsoon,103.1,5185,15,Difficult,27,23.0,Average,Low,80.0,3.1,7,Foggy,Yes,,No
+85,Pin Parvati Pass,Himachal Himalayas,Autumn,99.1,5299,14,Extreme,27,31.0,Average,Medium,72.0,9.1,12,Rainy,No,21761.0,No
+86,Bhrigu Lake,Himachal Himalayas,Autumn,17.9,4010,2,Moderate,29,26.9,Good,Medium,66.0,0.5,8,Clear,Yes,8055.0,Yes
+87,Hampta Pass,Himachal Himalayas,Autumn,34.8,4164,4,Moderate,48,25.3,Poor,Medium,59.0,0.4,5,Clear,Yes,17017.0,Yes
+88,Tadiandamol,Western Ghats (Karnataka),Autumn,11.9,1684,2,Easy,25,23.8,Poor,Medium,89.0,4.3,12,Rainy,No,5875.0,Yes
+89,Markha Valley,Ladakh Himalayas,Winter,80.7,4902,9,Difficult,20,21.7,Average,High,58.0,2.3,7,Clear,No,18294.0,Yes
+90,Kudremukh,Western Ghats (Karnataka),Winter,20.3,1917,2,Moderate,31,,Average,High,80.0,2.0,8,Rainy,Yes,,Yes
+91,Kedarkantha,Uttarakhand Himalayas,Autumn,16.2,3903,2,Moderate,31,22.2,Poor,High,70.0,0.4,6,Rainy,No,8903.0,Yes
+92,Roopkund,Uttarakhand Himalayas,Summer,52.0,5355,8,Difficult,24,23.1,Poor,Low,86.0,0.3,2,Clear,Yes,13997.0,No
+93,Triund,Himachal Himalayas,Summer,8.5,2886,1,Easy,39,17.5,Average,High,76.0,0.5,8,Windy,Yes,14968.0,Yes
+94,Chadar Trek,Ladakh Himalayas,Summer,67.3,3478,8,Extreme,21,21.4,Poor,High,69.0,2.4,6,Windy,No,19152.0,Yes
+95,Roopkund,Uttarakhand Himalayas,Winter,55.8,5003,6,Difficult,16,17.0,Poor,Medium,67.0,3.9,9,Windy,Yes,,Yes
+96,Kudremukh,Western Ghats (Karnataka),Autumn,23.4,1931,3,Moderate,35,23.1,Poor,Low,64.0,0.3,11,Clear,Yes,8900.0,No
+97,Triund,Himachal Himalayas,Monsoon,7.3,2775,1,Easy,36,20.6,Poor,Medium,75.0,,5,Windy,Yes,11751.0,Yes
+98,Har Ki Dun,Uttarakhand Himalayas,Summer,48.9,3759,7,Moderate,25,23.8,Poor,Medium,74.0,0.1,5,Clear,Yes,11400.0,Yes
+99,Pin Parvati Pass,Himachal Himalayas,Winter,137.6,5408,21,Extreme,30,19.7,Good,Medium,67.0,0.0,6,Clear,Yes,24900.0,Yes
+100,Har Ki Dun,Uttarakhand Himalayas,Autumn,55.1,3233,6,Moderate,49,21.9,Average,High,61.0,0.8,10,Rainy,No,18005.0,Yes
+101,Nag Tibba,Uttarakhand Himalayas,Autumn,16.0,2755,2,Easy,34,25.0,Poor,Low,77.0,0.3,4,Snowy,No,14071.0,No
+102,Triund,Himachal Himalayas,Spring,9.8,2943,1,Easy,41,,Average,Medium,70.0,2.4,10,Clear,No,11339.0,Yes
+103,Tadiandamol,Western Ghats (Karnataka),Autumn,12.1,1712,2,Easy,24,28.7,Poor,Medium,69.0,,9,Rainy,No,4649.0,Yes
+104,Tadiandamol,Western Ghats (Karnataka),Summer,13.8,1673,2,Easy,17,26.3,Average,Low,64.0,0.2,6,,No,13165.0,Yes
+105,Hampta Pass,Himachal Himalayas,Autumn,24.3,4159,3,Moderate,17,23.8,Average,Low,91.0,1.8,7,Foggy,Yes,14287.0,Yes
+106,Sandakphu,West Bengal Himalayas,Monsoon,26.3,3584,4,Moderate,44,23.0,Poor,Medium,66.0,0.3,8,Clear,Yes,11334.0,Yes
+107,Nag Tibba,Uttarakhand Himalayas,Autumn,13.8,3093,2,Easy,75,26.4,Poor,Low,54.0,4.9,6,Clear,No,5440.0,Yes
+108,Tadiandamol,Western Ghats (Karnataka),Winter,11.7,1804,2,Easy,29,18.7,Poor,Low,72.0,3.9,7,Rainy,Yes,7660.0,Yes
+109,Kang Yatse,Ladakh Himalayas,Spring,59.9,6069,7,Extreme,21,19.6,Good,High,79.0,1.2,7,Clear,No,18163.0,Yes
+110,Pin Parvati Pass,Himachal Himalayas,Winter,94.3,5163,13,Extreme,37,16.7,Poor,Medium,64.0,0.5,8,Snowy,Yes,16694.0,No
+111,Nag Tibba,Uttarakhand Himalayas,Winter,12.1,3171,1,Easy,27,17.5,Poor,High,58.0,1.1,4,Clear,Yes,11997.0,Yes
+112,Nag Tibba,Uttarakhand Himalayas,Summer,11.7,3091,1,Easy,30,,Average,Medium,84.0,0.9,7,Rainy,Yes,10421.0,Yes
+113,Markha Valley,Ladakh Himalayas,Autumn,55.9,5016,6,Difficult,23,28.2,Poor,Low,75.0,0.1,10,Foggy,Yes,17862.0,No
+114,Kedarkantha,Uttarakhand Himalayas,Summer,17.4,3605,2,Moderate,37,22.8,Poor,Medium,68.0,0.3,4,Foggy,No,8502.0,No
+115,Kalsubai,Western Ghats (Maharashtra),Autumn,5.7,1629,1,Easy,41,22.8,Average,Medium,57.0,1.4,10,Clear,No,5354.0,Yes
+116,Har Ki Dun,Uttarakhand Himalayas,Autumn,46.3,3530,7,Moderate,26,22.0,Good,High,70.0,5.5,6,Clear,Yes,16425.0,Yes
+117,Nag Tibba,Uttarakhand Himalayas,Winter,13.4,2967,1,Easy,16,22.3,Good,Medium,75.0,8.5,4,Foggy,No,8374.0,Yes
+118,Chadar Trek,Ladakh Himalayas,Summer,52.0,3392,6,Extreme,22,23.8,Poor,Low,70.0,5.5,14,Rainy,No,,No
+119,Everest Base Camp (India route prep),Nepal Himalayas,Winter,143.1,5403,16,Extreme,33,22.3,Poor,Medium,70.0,0.7,9,Foggy,Yes,30628.0,No
+120,Pin Parvati Pass,Himachal Himalayas,Summer,110.4,5470,17,Extreme,42,21.3,Average,Medium,81.0,0.5,11,Clear,Yes,24463.0,No
+121,Kedarkantha,Uttarakhand Himalayas,Summer,15.9,3912,2,Moderate,43,23.3,Good,Low,77.0,1.8,8,Clear,No,10762.0,Yes
+122,Nag Tibba,Uttarakhand Himalayas,Winter,18.2,3041,3,Easy,34,15.0,Poor,Medium,96.0,0.9,8,Rainy,Yes,14586.0,Yes
+123,Kedarkantha,Uttarakhand Himalayas,Spring,21.5,3885,2,Moderate,39,27.7,Average,Medium,52.0,2.2,7,Clear,No,13906.0,Yes
+124,Bhrigu Lake,Himachal Himalayas,Autumn,20.4,4345,3,Moderate,30,20.2,Poor,High,73.0,1.8,6,,Yes,10674.0,Yes
+125,Kang Yatse,Ladakh Himalayas,Monsoon,54.7,6336,8,Extreme,36,23.2,Average,Medium,69.0,0.9,4,,No,12584.0,No
+126,Valley of Flowers,Uttarakhand Himalayas,Winter,37.4,4082,5,Easy,31,22.8,Average,High,59.0,2.4,8,Windy,Yes,12765.0,Yes
+127,Kedarkantha,Uttarakhand Himalayas,Winter,21.5,3765,3,Moderate,24,20.8,Good,Medium,72.0,1.0,7,Snowy,Yes,12235.0,Yes
+128,Kang Yatse,Ladakh Himalayas,Summer,67.4,6301,7,Extreme,32,19.2,Poor,High,55.0,5.5,5,Rainy,Yes,17492.0,No
+129,Kedarkantha,Uttarakhand Himalayas,Monsoon,18.2,3613,2,Moderate,24,17.9,Poor,Medium,71.0,0.3,4,Foggy,Yes,12101.0,Yes
+130,Kang Yatse,Ladakh Himalayas,Winter,67.0,6165,9,Extreme,52,20.2,Good,Medium,80.0,1.5,6,Rainy,No,19126.0,No
+131,Kedarkantha,Uttarakhand Himalayas,Autumn,19.6,4168,2,Moderate,27,24.7,Poor,Low,84.0,2.9,6,Clear,Yes,11469.0,Yes
+132,Dzukou Valley,Northeast (Nagaland-Manipur),Autumn,16.2,2595,2,Moderate,16,27.3,Poor,Medium,66.0,3.6,8,Snowy,Yes,10657.0,Yes
+133,Everest Base Camp (India route prep),Nepal Himalayas,Winter,141.5,4947,17,Extreme,47,17.3,Average,High,87.0,5.6,7,Rainy,No,28516.0,Yes
+134,Kalsubai,Western Ghats (Maharashtra),Summer,5.9,1626,1,Easy,19,21.0,Good,Low,74.0,1.0,7,Windy,No,10680.0,Yes
+135,Goecha La,Sikkim Himalayas,Spring,116.9,4713,17,Difficult,20,22.5,Poor,Medium,86.0,0.9,9,Rainy,Yes,27500.0,No
+136,Hampta Pass,Himachal Himalayas,Summer,21.2,4369,3,Moderate,46,20.1,Poor,Low,75.0,3.7,4,Rainy,Yes,10021.0,Yes
+137,Everest Base Camp (India route prep),Nepal Himalayas,Winter,139.8,5699,15,Extreme,24,19.8,Poor,Low,,0.2,7,Clear,Yes,23169.0,No
+138,Har Ki Dun,Uttarakhand Himalayas,Winter,53.5,3662,6,Moderate,28,24.7,Poor,Low,55.0,1.0,8,Clear,Yes,21076.0,No
+139,Valley of Flowers,Uttarakhand Himalayas,Winter,41.0,3468,6,Easy,30,18.8,Poor,High,58.0,1.6,7,Clear,No,15531.0,Yes
+140,Triund,Himachal Himalayas,Autumn,9.8,2909,1,Easy,21,21.8,Poor,High,74.0,0.4,7,Clear,No,7203.0,Yes
+141,Nag Tibba,Uttarakhand Himalayas,Monsoon,14.3,3074,2,Easy,19,24.2,Good,Low,66.0,0.2,15,Windy,Yes,11144.0,Yes
+142,Sandakphu,West Bengal Himalayas,Winter,35.1,3554,5,Moderate,21,22.2,Poor,Medium,83.0,0.4,5,Clear,Yes,17315.0,No
+143,Markha Valley,Ladakh Himalayas,Spring,67.2,5572,8,Difficult,37,23.4,Poor,Low,65.0,3.3,4,Clear,Yes,19468.0,No
+144,Nag Tibba,Uttarakhand Himalayas,Autumn,12.2,3118,1,Easy,12,30.1,Poor,Low,71.0,1.6,7,Windy,No,11221.0,No
+145,Pin Parvati Pass,Himachal Himalayas,Monsoon,127.3,4892,16,Extreme,22,22.4,Poor,High,73.0,0.5,9,Windy,Yes,28420.0,No
+146,Valley of Flowers,Uttarakhand Himalayas,Autumn,39.1,3748,4,Easy,46,25.2,Poor,High,83.0,0.2,5,Rainy,No,13005.0,Yes
+147,Nag Tibba,Uttarakhand Himalayas,Winter,13.5,3091,2,Easy,17,25.0,Poor,Low,73.0,0.1,7,Clear,Yes,14289.0,Yes
+148,Pin Parvati Pass,Himachal Himalayas,Spring,118.1,5307,14,Extreme,18,25.0,Average,High,65.0,8.5,9,Rainy,Yes,27511.0,Yes
+149,Kudremukh,Western Ghats (Karnataka),Spring,21.3,1770,3,Moderate,27,22.9,Poor,Medium,82.0,0.4,10,Clear,No,11798.0,Yes
+150,Kalsubai,Western Ghats (Maharashtra),Spring,5.6,1761,1,Easy,32,30.7,,Low,66.0,0.2,9,Clear,Yes,8769.0,Yes
+151,Everest Base Camp (India route prep),Nepal Himalayas,Spring,144.4,5284,18,Extreme,26,20.5,Average,Medium,62.0,4.0,6,Rainy,No,31649.0,No
+152,Kedarkantha,Uttarakhand Himalayas,Summer,18.3,3900,2,Moderate,29,26.4,Poor,High,87.0,2.4,6,Windy,No,12573.0,Yes
+153,Triund,Himachal Himalayas,Summer,8.7,2842,1,Easy,33,21.7,Poor,Low,62.0,1.2,5,Windy,Yes,9950.0,Yes
+154,Bhrigu Lake,Himachal Himalayas,Summer,15.2,4327,2,Moderate,50,26.2,Poor,Low,53.0,0.2,3,Foggy,Yes,11585.0,Yes
+155,Chadar Trek,Ladakh Himalayas,Winter,68.3,3628,7,Extreme,21,27.9,Good,Low,77.0,0.9,5,Snowy,No,17591.0,Yes
+156,Chadar Trek,Ladakh Himalayas,Spring,59.5,3307,7,Extreme,34,26.6,Good,High,62.0,1.2,8,Windy,No,15602.0,Yes
+157,Dzukou Valley,Northeast (Nagaland-Manipur),Winter,12.4,2460,2,Moderate,30,19.8,Good,Medium,68.0,0.8,4,Clear,Yes,6888.0,Yes
+158,Rajmachi,Western Ghats (Maharashtra),Summer,13.2,891,2,Easy,13,20.1,Average,Medium,71.0,2.5,10,Clear,Yes,13362.0,Yes
+159,Hampta Pass,Himachal Himalayas,Monsoon,28.7,4585,3,Moderate,28,25.6,Poor,High,75.0,4.9,6,Clear,No,13980.0,No
+160,Kudremukh,Western Ghats (Karnataka),Winter,20.2,2115,2,Moderate,22,23.4,Average,Medium,71.0,4.4,7,Rainy,Yes,13371.0,Yes
+161,Nag Tibba,Uttarakhand Himalayas,Spring,16.5,3183,2,Easy,32,28.6,Average,Medium,67.0,0.4,13,Windy,Yes,9962.0,Yes
+162,Roopkund,Uttarakhand Himalayas,Summer,59.6,5029,8,Difficult,12,26.3,Poor,High,71.0,2.1,9,Windy,Yes,15129.0,No
+163,Dzukou Valley,Northeast (Nagaland-Manipur),Autumn,17.1,2524,2,Moderate,22,25.9,Average,Medium,55.0,1.1,7,Clear,No,11918.0,Yes
+164,Kalsubai,Western Ghats (Maharashtra),Summer,5.7,1607,1,Easy,17,21.4,Average,Low,72.0,5.1,8,Clear,Yes,5865.0,Yes
+165,Roopkund,Uttarakhand Himalayas,Spring,66.0,4697,7,Difficult,33,23.5,Average,Low,59.0,0.3,5,Clear,Yes,18912.0,No
+166,Tadiandamol,Western Ghats (Karnataka),Summer,9.2,1754,1,Easy,33,21.7,Poor,Medium,73.0,3.3,5,Rainy,No,13354.0,Yes
+167,Roopkund,Uttarakhand Himalayas,Winter,58.6,5096,6,Difficult,34,22.1,Poor,High,77.0,1.3,6,Snowy,No,19079.0,No
+168,Chadar Trek,Ladakh Himalayas,Winter,64.4,3489,8,Extreme,12,27.8,Good,Medium,,4.0,4,Rainy,Yes,17927.0,Yes
+169,Valley of Flowers,Uttarakhand Himalayas,Spring,40.8,3879,5,Easy,38,,Poor,High,70.0,0.7,6,Clear,Yes,14537.0,Yes
+170,Kudremukh,Western Ghats (Karnataka),Autumn,21.1,1866,3,Moderate,57,22.9,Average,Low,56.0,0.6,3,Clear,Yes,9434.0,No
+171,Triund,Himachal Himalayas,Autumn,11.2,2852,2,Easy,36,23.6,Poor,High,84.0,,5,Clear,Yes,10478.0,Yes
+172,Markha Valley,Ladakh Himalayas,Spring,67.4,5211,9,Difficult,12,22.7,Poor,Low,68.0,1.1,8,Clear,No,19207.0,No
+173,Hampta Pass,Himachal Himalayas,Summer,27.0,3992,3,Moderate,44,17.4,Good,Low,58.0,0.8,6,Clear,Yes,9409.0,Yes
+174,Roopkund,Uttarakhand Himalayas,Autumn,54.2,4663,7,Difficult,27,18.5,Poor,High,,1.1,10,Snowy,Yes,15070.0,No
+175,Sandakphu,West Bengal Himalayas,Winter,31.8,3957,5,Moderate,25,23.6,Poor,Low,87.0,1.5,9,Clear,No,9705.0,No
+176,Tadiandamol,Western Ghats (Karnataka),Monsoon,13.3,1696,1,Easy,18,24.1,Poor,Low,67.0,0.2,6,Clear,Yes,9579.0,Yes
+177,Chadar Trek,Ladakh Himalayas,Winter,50.7,3564,7,Extreme,27,21.4,Poor,Low,79.0,1.4,7,Windy,Yes,22114.0,No
+178,Tadiandamol,Western Ghats (Karnataka),Summer,12.4,1703,1,Easy,25,28.5,Poor,Low,60.0,1.4,9,Snowy,No,,No
+179,Pin Parvati Pass,Himachal Himalayas,Summer,118.7,5125,18,Extreme,14,24.2,Poor,Low,70.0,0.6,10,Rainy,No,,No
+180,Bhrigu Lake,Himachal Himalayas,Spring,16.8,3989,2,Moderate,41,22.6,Poor,Medium,77.0,1.7,6,Clear,No,11131.0,Yes
+181,Nag Tibba,Uttarakhand Himalayas,Summer,15.0,2933,2,Easy,28,21.4,Average,Medium,76.0,0.5,6,Clear,Yes,11977.0,Yes
+182,Roopkund,Uttarakhand Himalayas,Winter,50.2,4504,7,Difficult,12,23.6,Poor,High,71.0,0.7,9,Clear,Yes,17129.0,No
+183,Everest Base Camp (India route prep),Nepal Himalayas,Monsoon,112.8,5542,14,Extreme,37,22.8,Average,Low,85.0,1.6,12,Clear,No,26677.0,No
+184,Rajmachi,Western Ghats (Maharashtra),Spring,15.1,885,2,Easy,28,24.1,Average,Low,72.0,2.1,5,Clear,Yes,9881.0,Yes
+185,Kudremukh,Western Ghats (Karnataka),Autumn,20.6,1803,2,Moderate,25,21.6,Average,Medium,71.0,0.7,8,Rainy,Yes,11464.0,Yes
+186,Valley of Flowers,Uttarakhand Himalayas,Autumn,35.8,3757,5,Easy,39,22.8,Good,Low,57.0,1.7,5,Windy,No,13834.0,Yes
+187,Rajmachi,Western Ghats (Maharashtra),Summer,16.0,914,2,Easy,15,25.4,Poor,Medium,70.0,4.8,6,Snowy,No,15438.0,No
+188,Kalsubai,Western Ghats (Maharashtra),Monsoon,5.4,1788,1,Easy,40,23.8,Average,Low,60.0,1.0,7,Clear,Yes,10113.0,Yes
+189,Kudremukh,Western Ghats (Karnataka),Autumn,18.3,1927,3,Moderate,33,15.0,Average,High,73.0,7.4,4,Clear,Yes,11998.0,Yes
+190,Chadar Trek,Ladakh Himalayas,Monsoon,64.5,3359,9,Extreme,12,24.4,Poor,Medium,74.0,0.3,5,,Yes,14078.0,No
+191,Markha Valley,Ladakh Himalayas,Spring,59.0,4724,9,Difficult,21,23.1,Average,High,71.0,1.6,6,Clear,Yes,19587.0,Yes
+192,Valley of Flowers,Uttarakhand Himalayas,Monsoon,36.7,3366,5,Easy,33,17.3,Average,High,82.0,3.2,7,Clear,No,18858.0,Yes
+193,Sandakphu,West Bengal Himalayas,Monsoon,34.1,3759,4,Moderate,21,25.0,Good,Low,78.0,1.4,9,Windy,Yes,9369.0,Yes
+194,Dzukou Valley,Northeast (Nagaland-Manipur),Summer,13.0,2317,2,Moderate,17,23.3,Average,High,70.0,0.6,5,Clear,No,9706.0,Yes
+195,Everest Base Camp (India route prep),Nepal Himalayas,Monsoon,142.1,5146,18,Extreme,33,24.7,Good,Medium,50.0,2.6,9,Clear,Yes,30140.0,Yes
+196,Roopkund,Uttarakhand Himalayas,Winter,55.8,4941,6,Difficult,28,25.7,Average,Medium,62.0,2.1,10,Snowy,Yes,21635.0,No
+197,Kalsubai,Western Ghats (Maharashtra),Summer,6.7,1707,1,Easy,34,23.1,Poor,Medium,89.0,1.5,7,,Yes,5965.0,Yes
+198,Kudremukh,Western Ghats (Karnataka),Spring,21.3,1770,3,Moderate,27,22.9,Poor,Medium,82.0,0.4,10,Clear,No,11798.0,Yes
+199,Kedarkantha,Uttarakhand Himalayas,Monsoon,23.3,3948,3,Moderate,40,20.2,Average,Medium,60.0,0.8,8,,Yes,13282.0,Yes
+200,Kedarkantha,Uttarakhand Himalayas,Summer,21.6,3636,2,Moderate,26,27.8,Poor,Medium,75.0,0.2,4,Foggy,No,10836.0,Yes
+201,Roopkund,Uttarakhand Himalayas,Monsoon,56.0,5171,7,Difficult,18,21.0,Average,Low,75.0,1.5,5,Rainy,Yes,72817.28999567684,No
+202,Chadar Trek,Ladakh Himalayas,Autumn,61.3,3100,8,Extreme,36,20.2,Average,Medium,79.0,2.0,7,Rainy,No,16437.0,Yes
+203,Kang Yatse,Ladakh Himalayas,Spring,66.6,6419,8,Extreme,30,23.1,Good,Medium,67.0,1.2,6,Clear,Yes,21296.0,Yes
+204,Roopkund,Uttarakhand Himalayas,Winter,42.6,5254,5,Difficult,22,21.6,Poor,High,84.0,4.9,5,Clear,Yes,15887.0,No
+205,Nag Tibba,Uttarakhand Himalayas,Summer,14.3,3073,2,Easy,21,21.9,Average,High,70.0,,5,,Yes,,Yes
+206,Roopkund,Uttarakhand Himalayas,Winter,41.5,4877,4,Difficult,47,22.1,Poor,Medium,72.0,1.3,4,,Yes,10707.0,No
+207,Tadiandamol,Western Ghats (Karnataka),Autumn,14.4,1791,2,Easy,29,32.9,Good,Medium,75.0,2.2,7,Snowy,Yes,12820.0,Yes
+208,Goecha La,Sikkim Himalayas,Summer,87.6,5115,14,Difficult,22,19.4,Poor,High,63.0,1.6,4,Clear,Yes,26919.0,Yes
+209,Kedarkantha,Uttarakhand Himalayas,Autumn,21.7,3519,3,Moderate,30,26.1,Average,High,75.0,5.4,5,,Yes,8604.0,Yes
+210,Kang Yatse,Ladakh Himalayas,Autumn,78.8,6372,10,Extreme,19,16.6,Poor,High,79.0,0.0,6,,No,16834.0,No
+211,Bhrigu Lake,Himachal Himalayas,Summer,13.7,3974,2,Moderate,30,26.5,Average,High,71.0,0.4,7,Snowy,Yes,9394.0,Yes
+212,Hampta Pass,Himachal Himalayas,Winter,25.8,4079,4,Moderate,35,24.6,Poor,Low,76.0,,5,Clear,Yes,9718.0,Yes
+213,Everest Base Camp (India route prep),Nepal Himalayas,Autumn,139.7,5457,22,Extreme,20,25.0,Average,High,52.0,0.9,6,Clear,No,30174.0,No
+214,Kudremukh,Western Ghats (Karnataka),Summer,20.9,1888,3,Moderate,39,25.7,Average,High,75.0,2.5,6,Snowy,No,11779.0,Yes
+215,Har Ki Dun,Uttarakhand Himalayas,Autumn,55.6,3480,8,Moderate,23,24.6,Poor,Low,71.0,1.4,4,Clear,Yes,17943.0,No
+216,Everest Base Camp (India route prep),Nepal Himalayas,Winter,149.9,5507,19,Extreme,14,23.5,Poor,High,76.0,3.1,9,Windy,No,30261.0,No
+217,Everest Base Camp (India route prep),Nepal Himalayas,Summer,108.1,5582,11,Extreme,44,27.8,Poor,Medium,79.0,4.0,6,Foggy,Yes,29103.0,Yes
+218,Markha Valley,Ladakh Himalayas,Winter,52.5,5141,7,Difficult,28,24.7,Poor,High,80.0,1.6,7,Rainy,No,15524.0,Yes
+219,Kang Yatse,Ladakh Himalayas,Autumn,61.4,6147,9,Extreme,34,22.1,Poor,High,54.0,0.2,11,Rainy,No,18273.0,No
+220,Hampta Pass,Himachal Himalayas,Summer,30.9,4378,3,Moderate,42,22.8,Poor,Medium,68.0,1.1,4,Snowy,Yes,9436.0,Yes
+221,Har Ki Dun,Uttarakhand Himalayas,Winter,44.2,3967,5,Moderate,26,24.5,,Medium,61.0,2.1,6,Clear,No,,Yes
+222,Triund,Himachal Himalayas,Monsoon,10.2,2912,1,Easy,30,21.7,Average,High,83.0,6.6,11,Clear,Yes,10702.0,Yes
+223,Kudremukh,Western Ghats (Karnataka),Winter,22.2,1821,3,Moderate,24,17.9,Poor,Medium,63.0,5.7,5,Foggy,Yes,14012.0,Yes
+224,Goecha La,Sikkim Himalayas,Winter,89.8,5018,14,Difficult,28,22.1,Poor,Medium,78.0,2.0,8,Clear,No,21659.0,Yes
+225,Roopkund,Uttarakhand Himalayas,Monsoon,46.0,5214,8,Difficult,44,24.7,Average,Medium,65.0,3.6,5,Snowy,No,17867.0,No
+226,Kudremukh,Western Ghats (Karnataka),Winter,23.7,1977,3,Moderate,43,21.7,Good,Medium,,1.1,13,Snowy,Yes,8669.0,Yes
+227,Dzukou Valley,Northeast (Nagaland-Manipur),Monsoon,18.6,2482,2,Moderate,32,28.7,Poor,Low,63.0,0.9,10,Clear,Yes,8980.0,No
+228,Kedarkantha,Uttarakhand Himalayas,Spring,20.1,3848,3,Moderate,26,27.7,Average,Medium,78.0,1.6,3,Windy,Yes,9913.0,Yes
+229,Chadar Trek,Ladakh Himalayas,Spring,61.6,3586,7,Extreme,16,22.4,Poor,Medium,86.0,7.0,13,Rainy,Yes,15808.0,No
+230,Markha Valley,Ladakh Himalayas,Spring,61.0,4975,9,Difficult,23,25.3,Poor,Low,50.0,3.4,8,Rainy,Yes,21185.0,No
+231,Rajmachi,Western Ghats (Maharashtra),Summer,13.1,893,2,Easy,35,23.8,Good,High,69.0,2.2,9,Windy,Yes,6854.0,Yes
+232,Kedarkantha,Uttarakhand Himalayas,Spring,17.4,3634,2,Moderate,30,22.5,Average,Medium,79.0,0.4,7,Windy,Yes,6365.0,Yes
+233,Goecha La,Sikkim Himalayas,Winter,88.3,4736,10,Difficult,31,27.4,Average,Low,82.0,3.4,7,Clear,Yes,19928.0,Yes
+234,Valley of Flowers,Uttarakhand Himalayas,Autumn,38.9,3767,4,Easy,24,25.1,Poor,Medium,61.0,4.6,11,Snowy,No,13836.0,Yes
+235,Roopkund,Uttarakhand Himalayas,Monsoon,51.4,4867,6,Difficult,37,24.3,,Medium,61.0,1.0,9,Rainy,No,16090.0,No
+236,Kalsubai,Western Ghats (Maharashtra),Autumn,6.1,1787,1,Easy,32,23.9,Average,Low,79.0,5.5,4,Snowy,Yes,12255.0,Yes
+237,Goecha La,Sikkim Himalayas,Autumn,88.0,5146,10,Difficult,18,22.8,Average,Medium,,0.4,9,Foggy,Yes,14518.0,Yes
+238,Kudremukh,Western Ghats (Karnataka),Summer,13.3,1861,1,Moderate,23,,Poor,Medium,79.0,0.1,8,Rainy,Yes,10727.0,No
+239,Rajmachi,Western Ghats (Maharashtra),Autumn,16.4,865,2,Easy,28,26.2,Poor,Low,68.0,0.0,4,Snowy,Yes,14264.0,No
+240,Markha Valley,Ladakh Himalayas,Monsoon,72.5,5172,8,Difficult,29,18.6,Good,High,89.0,0.6,5,Rainy,Yes,21846.0,Yes
+241,Markha Valley,Ladakh Himalayas,Autumn,63.7,5148,7,Difficult,25,22.7,Good,High,77.0,1.4,4,Rainy,Yes,14684.0,Yes
+242,Goecha La,Sikkim Himalayas,Autumn,87.6,4576,10,Difficult,38,19.4,Poor,Medium,55.0,0.9,6,Windy,Yes,21532.0,No
+243,Nag Tibba,Uttarakhand Himalayas,Summer,17.2,2998,2,Easy,29,18.3,Poor,Medium,79.0,4.6,6,Rainy,No,11935.0,Yes
+244,Nag Tibba,Uttarakhand Himalayas,Autumn,16.1,2825,2,Easy,31,23.9,Poor,Low,71.0,0.5,9,Clear,No,11800.0,Yes
+245,Dzukou Valley,Northeast (Nagaland-Manipur),Autumn,12.3,2556,2,Moderate,37,25.6,Average,High,69.0,2.8,7,Snowy,Yes,9207.0,Yes
+246,Nag Tibba,Uttarakhand Himalayas,Spring,13.8,3264,2,Easy,35,22.4,Poor,Low,85.0,0.7,6,,Yes,10353.0,Yes
+247,Kedarkantha,Uttarakhand Himalayas,Monsoon,16.9,3815,2,Moderate,31,19.6,,High,69.0,4.6,1,Clear,No,12098.0,Yes
+248,Pin Parvati Pass,Himachal Himalayas,Autumn,113.9,5402,15,Extreme,37,20.6,Poor,Medium,78.0,6.8,6,Rainy,Yes,22499.0,No
+249,Chadar Trek,Ladakh Himalayas,Winter,43.9,3456,5,Extreme,34,27.9,,High,80.0,1.8,7,Snowy,Yes,19703.0,Yes
+250,Everest Base Camp (India route prep),Nepal Himalayas,Summer,128.9,5081,14,Extreme,32,20.6,Average,Low,66.0,1.0,10,Clear,Yes,,No
+251,Bhrigu Lake,Himachal Himalayas,Winter,20.7,4306,3,Moderate,36,22.3,Poor,Medium,80.0,0.5,5,Snowy,Yes,9655.0,Yes
+252,Tadiandamol,Western Ghats (Karnataka),Autumn,11.0,1728,1,Easy,19,22.4,Poor,Medium,,0.7,6,Windy,Yes,8014.0,Yes
+253,Triund,Himachal Himalayas,Autumn,10.0,2809,1,Easy,41,28.9,Good,Low,53.0,2.7,10,Foggy,No,9579.0,Yes
+254,Pin Parvati Pass,Himachal Himalayas,Autumn,115.3,5913,15,Extreme,42,32.7,Average,Low,80.0,1.0,7,Clear,No,24066.0,No
+255,Har Ki Dun,Uttarakhand Himalayas,Monsoon,48.5,3564,6,Moderate,36,23.3,Poor,Medium,74.0,2.8,11,Clear,Yes,16311.0,Yes
+256,Dzukou Valley,Northeast (Nagaland-Manipur),Summer,13.4,2412,1,Moderate,26,,Poor,Medium,76.0,3.9,9,Clear,Yes,10706.0,No
+257,Sandakphu,West Bengal Himalayas,Autumn,37.7,3640,4,Moderate,36,26.6,Poor,High,70.0,2.7,11,Rainy,No,14496.0,Yes
+258,Dzukou Valley,Northeast (Nagaland-Manipur),Spring,13.3,2492,2,Moderate,19,22.1,Poor,Low,66.0,0.0,6,Snowy,Yes,,No
+259,Har Ki Dun,Uttarakhand Himalayas,Autumn,51.3,3492,6,Moderate,34,20.2,Average,Medium,70.0,0.1,7,Snowy,Yes,16216.0,No
+260,Tadiandamol,Western Ghats (Karnataka),Autumn,10.4,1831,1,Easy,26,25.2,Poor,Medium,76.0,0.8,8,Rainy,Yes,10944.0,Yes
+261,Hampta Pass,Himachal Himalayas,Monsoon,26.6,4419,4,Moderate,13,27.5,,Medium,83.0,3.8,6,Rainy,No,10551.0,No
+262,Valley of Flowers,Uttarakhand Himalayas,Spring,36.0,3685,5,Easy,39,20.7,Poor,High,83.0,2.0,7,Snowy,Yes,15557.0,Yes
+263,Nag Tibba,Uttarakhand Himalayas,Summer,14.3,2988,2,Easy,19,24.6,Poor,High,63.0,1.2,9,Foggy,No,13538.0,Yes
+264,Goecha La,Sikkim Himalayas,Monsoon,77.8,5246,12,Difficult,78,23.1,Average,Low,89.0,2.6,4,Clear,Yes,22767.0,No
+265,Valley of Flowers,Uttarakhand Himalayas,Winter,41.8,3798,5,Easy,27,22.8,Average,Low,66.0,0.0,7,,Yes,14506.0,Yes
+266,Dzukou Valley,Northeast (Nagaland-Manipur),Winter,14.4,2539,2,Moderate,27,21.2,Good,High,67.0,,9,Rainy,Yes,9977.0,Yes
+267,Triund,Himachal Himalayas,Spring,8.1,2675,1,Easy,33,20.8,Average,High,63.0,0.5,7,Clear,No,4941.0,Yes
+268,Dzukou Valley,Northeast (Nagaland-Manipur),Summer,14.9,2538,2,Moderate,34,21.4,Average,Medium,87.0,1.0,7,Clear,Yes,11773.0,Yes
+269,Valley of Flowers,Uttarakhand Himalayas,Summer,38.9,3680,5,Easy,23,22.8,Poor,Low,67.0,1.0,5,Clear,Yes,16005.0,Yes
+270,Kang Yatse,Ladakh Himalayas,Winter,74.2,6462,8,Extreme,45,20.4,Average,High,61.0,1.1,9,Rainy,Yes,26945.0,Yes
+271,Kang Yatse,Ladakh Himalayas,Monsoon,59.8,6354,7,Extreme,35,19.5,Average,Medium,72.0,2.3,7,Rainy,Yes,18785.0,No
+272,Bhrigu Lake,Himachal Himalayas,Summer,17.9,4264,2,Moderate,29,17.8,Good,Low,65.0,2.0,8,Clear,No,14487.0,Yes
+273,Valley of Flowers,Uttarakhand Himalayas,Summer,42.8,3572,5,Easy,19,21.1,Poor,Low,65.0,,7,Foggy,Yes,13086.0,No
+274,Kudremukh,Western Ghats (Karnataka),Monsoon,21.3,1817,3,Moderate,39,19.6,Poor,Low,82.0,0.4,4,Clear,Yes,10434.0,No
+275,Everest Base Camp (India route prep),Nepal Himalayas,Summer,152.3,5607,22,Extreme,8,23.5,Good,Medium,63.0,0.6,8,Clear,No,30085.0,No
+276,Tadiandamol,Western Ghats (Karnataka),Summer,11.6,1542,1,Easy,37,21.2,Average,Low,59.0,1.0,4,Snowy,No,9925.0,Yes
+277,Kedarkantha,Uttarakhand Himalayas,Summer,19.2,3572,2,Moderate,26,24.4,,Low,65.0,,7,Windy,No,11332.0,Yes
+278,Kudremukh,Western Ghats (Karnataka),Summer,17.4,1866,2,Moderate,39,21.6,Average,Medium,73.0,2.3,4,Snowy,Yes,14359.0,Yes
+279,Kang Yatse,Ladakh Himalayas,Summer,58.4,6444,6,Extreme,26,,Good,Medium,79.0,0.6,4,Windy,Yes,19465.0,Yes
+280,Hampta Pass,Himachal Himalayas,Winter,28.1,4651,3,Moderate,19,21.4,Poor,Medium,59.0,2.8,11,Clear,No,12055.0,Yes
+281,Roopkund,Uttarakhand Himalayas,Autumn,63.7,5071,10,Difficult,29,25.7,Good,High,60.0,0.3,1,Windy,No,16138.0,Yes
+282,Kalsubai,Western Ghats (Maharashtra),Spring,5.4,1734,1,Easy,27,24.1,Average,Low,71.0,0.1,6,Windy,No,4374.0,Yes
+283,Kedarkantha,Uttarakhand Himalayas,Monsoon,16.7,3689,2,Moderate,8,22.6,Good,Low,90.0,1.3,4,Foggy,Yes,7926.0,Yes
+284,Rajmachi,Western Ghats (Maharashtra),Summer,16.3,906,2,Easy,18,22.5,Poor,High,74.0,1.9,9,Clear,Yes,8134.0,Yes
+285,Markha Valley,Ladakh Himalayas,Spring,52.8,5133,8,Difficult,34,20.1,,High,75.0,1.0,6,Rainy,No,11791.0,Yes
+286,Roopkund,Uttarakhand Himalayas,Spring,51.6,5217,6,Difficult,22,23.8,Average,Low,71.0,3.8,7,Foggy,Yes,14757.0,No
+287,Valley of Flowers,Uttarakhand Himalayas,Autumn,34.5,3749,4,Easy,41,24.1,Poor,Low,86.0,0.9,5,Foggy,No,15981.0,Yes
+288,Roopkund,Uttarakhand Himalayas,Monsoon,53.5,4812,7,Difficult,15,26.2,Poor,Medium,64.0,0.8,10,Snowy,Yes,152090.04965182606,No
+289,Hampta Pass,Himachal Himalayas,Summer,21.5,4662,3,Moderate,22,20.9,Poor,Low,71.0,1.0,5,Clear,Yes,13169.0,No
+290,Kudremukh,Western Ghats (Karnataka),Monsoon,19.6,1947,2,Moderate,19,,Poor,Medium,55.0,0.2,8,Snowy,No,10118.0,Yes
+291,Kedarkantha,Uttarakhand Himalayas,Spring,16.7,3643,2,Moderate,19,22.6,Average,Medium,64.0,6.8,7,Clear,No,10278.0,Yes
+292,Kudremukh,Western Ghats (Karnataka),Winter,21.0,1845,2,Moderate,32,22.6,Poor,High,68.0,0.7,4,Windy,Yes,11361.0,Yes
+293,Markha Valley,Ladakh Himalayas,Summer,78.8,4779,11,Difficult,24,21.4,Average,High,91.0,4.9,8,Snowy,No,20988.0,Yes
+294,Kedarkantha,Uttarakhand Himalayas,Spring,19.6,4141,3,Moderate,40,27.6,Poor,Low,78.0,2.3,6,Snowy,Yes,9548.0,No
+295,Kalsubai,Western Ghats (Maharashtra),Monsoon,6.6,1620,1,Easy,37,20.9,Average,Medium,70.0,1.3,7,Snowy,Yes,8909.0,Yes
+296,Goecha La,Sikkim Himalayas,Spring,82.6,5042,10,Difficult,15,22.0,Poor,Medium,68.0,3.6,7,Clear,Yes,23567.0,Yes
+297,Nag Tibba,Uttarakhand Himalayas,Summer,14.2,3057,2,Easy,18,21.2,Poor,Medium,85.0,0.0,6,Clear,Yes,8456.0,Yes
+298,Sandakphu,West Bengal Himalayas,Autumn,32.5,3430,5,Moderate,36,23.3,Average,Medium,87.0,1.7,5,Clear,No,12965.0,Yes
+299,Roopkund,Uttarakhand Himalayas,Spring,63.9,5083,11,Difficult,24,22.8,Poor,High,68.0,1.9,5,Windy,Yes,22317.0,Yes
+300,Valley of Flowers,Uttarakhand Himalayas,Monsoon,38.0,3693,5,Easy,14,22.9,Poor,Medium,,0.7,11,Rainy,Yes,13930.0,No
+301,Sandakphu,West Bengal Himalayas,Winter,28.1,3643,3,Moderate,36,18.3,Average,Medium,69.0,3.0,8,,Yes,12139.0,Yes
+302,Triund,Himachal Himalayas,Summer,9.7,2983,1,Easy,29,15.8,Poor,High,68.0,,7,Clear,Yes,5187.0,Yes
+303,Pin Parvati Pass,Himachal Himalayas,Winter,112.7,4934,15,Extreme,28,24.8,,Low,60.0,0.6,6,Clear,No,22751.0,No
+304,Hampta Pass,Himachal Himalayas,Monsoon,32.4,4032,4,Moderate,36,21.1,Average,High,54.0,1.2,10,Snowy,Yes,12192.0,Yes
+305,Pin Parvati Pass,Himachal Himalayas,Autumn,96.9,5644,13,Extreme,29,21.1,Average,Low,71.0,4.2,6,Snowy,No,20941.0,No
+306,Chadar Trek,Ladakh Himalayas,Winter,59.1,3163,7,Extreme,24,24.3,Average,Low,68.0,,8,Foggy,No,16987.0,No
+307,Valley of Flowers,Uttarakhand Himalayas,Summer,33.2,3521,5,Easy,8,18.7,Average,Low,69.0,2.4,8,Clear,No,12834.0,Yes
+308,Rajmachi,Western Ghats (Maharashtra),Winter,13.1,927,2,Easy,23,22.4,Poor,Medium,61.0,,9,Windy,Yes,7990.0,Yes
+309,Chadar Trek,Ladakh Himalayas,Spring,61.4,3313,8,Extreme,25,23.7,Poor,Low,56.0,,6,Foggy,No,15096.0,No
+310,Kalsubai,Western Ghats (Maharashtra),Summer,5.9,1574,1,Easy,33,26.0,Poor,High,67.0,2.2,9,Snowy,Yes,9829.0,Yes
+311,Roopkund,Uttarakhand Himalayas,Summer,54.5,4815,6,Difficult,12,25.0,Good,Medium,71.0,3.5,4,Windy,No,16548.0,Yes
+312,Bhrigu Lake,Himachal Himalayas,Monsoon,18.2,4075,3,Moderate,33,17.2,Good,Medium,69.0,3.6,4,Snowy,Yes,8390.0,Yes
+313,Roopkund,Uttarakhand Himalayas,Winter,46.9,5347,7,Difficult,39,23.7,Poor,Medium,83.0,0.7,14,Clear,Yes,18563.0,No
+314,Tadiandamol,Western Ghats (Karnataka),Autumn,13.4,1791,2,Easy,21,23.2,Good,Medium,73.0,2.3,8,Windy,No,7159.0,Yes
+315,Sandakphu,West Bengal Himalayas,Summer,33.1,3594,3,Moderate,28,19.4,Poor,Low,61.0,0.6,11,Foggy,No,15534.0,No
+316,Roopkund,Uttarakhand Himalayas,Spring,44.9,4674,6,Difficult,33,22.8,Poor,Low,82.0,5.1,11,,Yes,16786.0,No
+317,Kang Yatse,Ladakh Himalayas,Autumn,75.4,6528,12,Extreme,40,21.3,Poor,Medium,,2.4,7,Rainy,Yes,16624.0,No
+318,Pin Parvati Pass,Himachal Himalayas,Winter,108.7,5313,14,Extreme,40,19.2,Good,Low,68.0,0.3,9,Rainy,Yes,21052.0,No
+319,Goecha La,Sikkim Himalayas,Spring,92.6,4736,15,Difficult,31,15.2,Poor,Low,58.0,1.5,10,Clear,Yes,17152.0,No
+320,Everest Base Camp (India route prep),Nepal Himalayas,Spring,145.2,4996,21,Extreme,24,16.6,Average,High,75.0,3.1,4,Rainy,Yes,25320.0,No
+321,Nag Tibba,Uttarakhand Himalayas,Autumn,12.2,2715,1,Easy,29,27.9,Poor,Medium,73.0,3.5,7,Clear,Yes,11148.0,Yes
+322,Valley of Flowers,Uttarakhand Himalayas,Winter,36.4,3224,6,Easy,45,21.0,Poor,High,71.0,2.3,8,Clear,Yes,16294.0,Yes
+323,Dzukou Valley,Northeast (Nagaland-Manipur),Winter,16.2,2382,2,Moderate,27,28.3,Poor,Low,83.0,6.1,5,Clear,Yes,10189.0,Yes
+324,Kedarkantha,Uttarakhand Himalayas,Winter,18.2,3756,2,Moderate,30,31.7,Poor,Low,68.0,1.1,11,Snowy,Yes,13596.0,Yes
+325,Har Ki Dun,Uttarakhand Himalayas,Autumn,48.3,3812,7,Moderate,29,22.1,Average,Medium,79.0,1.0,8,Clear,No,10310.0,Yes
+326,Bhrigu Lake,Himachal Himalayas,Summer,17.9,4056,2,Moderate,23,29.2,Poor,Medium,,0.2,8,Clear,No,10372.0,Yes
+327,Bhrigu Lake,Himachal Himalayas,Summer,20.0,4307,2,Moderate,32,25.1,Poor,Medium,68.0,1.7,9,Rainy,No,11827.0,No
+328,Everest Base Camp (India route prep),Nepal Himalayas,Autumn,104.4,5384,17,Extreme,39,26.6,Average,Medium,75.0,3.9,10,Rainy,Yes,26934.0,No
+329,Hampta Pass,Himachal Himalayas,Autumn,22.1,4509,4,Moderate,16,29.2,Good,Medium,75.0,4.1,8,Snowy,No,17063.0,Yes
+330,Bhrigu Lake,Himachal Himalayas,Autumn,21.6,4509,2,Moderate,55,23.4,Average,Low,81.0,3.6,8,Snowy,No,6560.0,No
+331,Kalsubai,Western Ghats (Maharashtra),Summer,6.8,1695,1,Easy,78,16.3,,High,83.0,7.5,8,Snowy,No,6285.0,Yes
+332,Pin Parvati Pass,Himachal Himalayas,Monsoon,125.7,5235,13,Extreme,30,22.4,,Medium,71.0,0.0,11,Clear,Yes,29212.0,No
+333,Valley of Flowers,Uttarakhand Himalayas,Summer,37.9,3728,4,Easy,22,30.4,Good,Medium,85.0,0.4,7,Snowy,No,8712.0,Yes
+334,Tadiandamol,Western Ghats (Karnataka),Spring,10.2,1862,1,Easy,21,23.9,Poor,High,73.0,3.4,7,Clear,Yes,13605.0,Yes
+335,Goecha La,Sikkim Himalayas,Monsoon,97.7,4645,14,Difficult,37,22.8,Average,Low,75.0,,6,Rainy,Yes,27791.0,Yes
+336,Tadiandamol,Western Ghats (Karnataka),Summer,11.6,1768,1,Easy,40,20.3,Poor,Medium,60.0,5.9,4,Clear,Yes,98344.92902385978,Yes
+337,Goecha La,Sikkim Himalayas,Winter,90.9,4802,10,Difficult,47,23.0,Poor,High,74.0,0.1,6,Clear,Yes,26128.0,Yes
+338,Kalsubai,Western Ghats (Maharashtra),Autumn,6.2,1595,1,Easy,30,24.8,Good,Medium,57.0,5.2,10,Windy,Yes,6146.0,Yes
+339,Har Ki Dun,Uttarakhand Himalayas,Spring,53.5,3435,7,Moderate,45,20.3,Poor,Medium,86.0,0.5,7,Windy,No,21383.0,Yes
+340,Roopkund,Uttarakhand Himalayas,Monsoon,48.4,4939,7,Difficult,21,26.6,Good,High,66.0,5.9,9,Snowy,Yes,16459.0,Yes
+341,Chadar Trek,Ladakh Himalayas,Autumn,61.4,3126,8,Extreme,26,20.7,Good,Medium,50.0,0.9,12,Clear,Yes,18126.0,Yes
+342,Kudremukh,Western Ghats (Karnataka),Winter,16.4,1917,2,Moderate,22,22.2,Average,Low,50.0,0.4,4,Snowy,Yes,12093.0,Yes
+343,Kalsubai,Western Ghats (Maharashtra),Autumn,6.8,1577,1,Easy,41,21.6,Average,Low,60.0,1.4,4,Foggy,No,7395.0,Yes
+344,Kudremukh,Western Ghats (Karnataka),Winter,20.2,2115,2,Moderate,22,23.4,Average,Medium,71.0,4.4,7,Rainy,Yes,13371.0,Yes
+345,Markha Valley,Ladakh Himalayas,Winter,63.1,4609,8,Difficult,23,21.7,,Medium,82.0,0.9,7,Windy,Yes,19190.0,Yes
+346,Pin Parvati Pass,Himachal Himalayas,Winter,103.4,5355,14,Extreme,32,23.0,Poor,Medium,68.0,0.9,4,Clear,Yes,23699.0,No
+347,Kang Yatse,Ladakh Himalayas,Winter,69.9,6072,9,Extreme,20,28.1,Average,Low,64.0,1.4,5,Windy,Yes,13585.0,No
+348,Kalsubai,Western Ghats (Maharashtra),Summer,5.8,1549,1,Easy,23,22.3,Poor,Medium,77.0,1.4,7,Rainy,Yes,8737.0,Yes
+349,Kudremukh,Western Ghats (Karnataka),Summer,19.4,1832,3,Moderate,38,28.3,Poor,Medium,81.0,4.1,7,Snowy,Yes,11337.0,Yes
+350,Nag Tibba,Uttarakhand Himalayas,Summer,15.2,2999,2,Easy,50,21.9,Average,Low,63.0,3.9,8,Rainy,Yes,88920.70291912917,Yes
+351,Markha Valley,Ladakh Himalayas,Summer,64.9,4804,6,Difficult,38,24.5,Poor,Medium,78.0,3.8,5,Rainy,Yes,18029.0,No
+352,Markha Valley,Ladakh Himalayas,Monsoon,75.9,5164,9,Difficult,33,22.5,Poor,High,69.0,3.8,3,Foggy,Yes,19327.0,No
+353,Hampta Pass,Himachal Himalayas,Spring,24.7,4127,3,Moderate,12,16.8,Poor,High,56.0,0.1,6,Clear,Yes,9959.0,Yes
+354,Goecha La,Sikkim Himalayas,Winter,77.5,4943,11,Difficult,24,33.9,Good,High,70.0,0.4,5,Rainy,No,14553.0,Yes
+355,Everest Base Camp (India route prep),Nepal Himalayas,Winter,127.1,5190,14,Extreme,33,27.8,Good,Medium,78.0,5.5,8,Windy,Yes,,Yes
+356,Everest Base Camp (India route prep),Nepal Himalayas,Autumn,113.9,5569,14,Extreme,31,22.5,Poor,Low,67.0,0.8,8,Foggy,Yes,25189.0,No
+357,Kudremukh,Western Ghats (Karnataka),Monsoon,21.6,1884,3,Moderate,13,24.5,Poor,Low,74.0,2.0,8,Foggy,Yes,13340.0,No
+358,Har Ki Dun,Uttarakhand Himalayas,Spring,49.2,4024,8,Moderate,29,18.3,Poor,High,50.0,3.1,5,Snowy,Yes,14021.0,Yes
+359,Valley of Flowers,Uttarakhand Himalayas,Summer,41.5,3672,4,Easy,60,20.5,Poor,Medium,63.0,1.1,7,Clear,Yes,11529.0,Yes
+360,Goecha La,Sikkim Himalayas,Monsoon,74.9,5172,12,Difficult,14,25.8,Poor,Low,78.0,4.6,11,Clear,Yes,18747.0,No
+361,Kudremukh,Western Ghats (Karnataka),Summer,19.1,1900,2,Moderate,38,20.6,Poor,Low,62.0,3.6,10,Rainy,Yes,11039.0,No
+362,Sandakphu,West Bengal Himalayas,Spring,34.5,3777,4,Moderate,49,27.2,Average,Medium,90.0,1.1,5,Snowy,Yes,6367.0,Yes
+363,Valley of Flowers,Uttarakhand Himalayas,Monsoon,38.9,3173,5,Easy,27,25.6,Average,Medium,71.0,4.3,10,Snowy,Yes,9520.0,Yes
+364,Nag Tibba,Uttarakhand Himalayas,Autumn,18.3,3020,2,Easy,28,21.6,Average,High,66.0,0.7,4,Snowy,Yes,10997.0,Yes
+365,Tadiandamol,Western Ghats (Karnataka),Spring,12.8,1735,2,Easy,16,21.8,Average,Low,72.0,0.9,5,,No,8064.0,No
+366,Rajmachi,Western Ghats (Maharashtra),Autumn,11.7,891,2,Easy,21,22.7,Average,High,65.0,0.2,10,Rainy,No,9789.0,Yes
+367,Kudremukh,Western Ghats (Karnataka),Winter,26.2,2032,3,Moderate,31,29.0,Average,Low,78.0,1.0,3,Foggy,No,10275.0,No
+368,Bhrigu Lake,Himachal Himalayas,Spring,17.7,4424,3,Moderate,23,27.2,Poor,Medium,76.0,2.6,9,Windy,Yes,5618.0,Yes
+369,Hampta Pass,Himachal Himalayas,Summer,27.1,4678,3,Moderate,24,25.9,Average,Medium,76.0,0.2,6,Windy,No,14463.0,No
+370,Roopkund,Uttarakhand Himalayas,Spring,59.3,4888,6,Difficult,20,28.1,Poor,Medium,67.0,2.7,13,Clear,Yes,18006.0,Yes
+371,Kedarkantha,Uttarakhand Himalayas,Summer,17.5,3799,2,Moderate,20,25.4,Average,Medium,68.0,0.0,3,Rainy,Yes,7585.0,Yes
+372,Valley of Flowers,Uttarakhand Himalayas,Autumn,41.5,3702,7,Easy,15,,Average,Medium,73.0,1.8,5,Foggy,Yes,9704.0,Yes
+373,Har Ki Dun,Uttarakhand Himalayas,Summer,53.7,3767,9,Moderate,34,19.7,Average,Medium,67.0,2.7,9,Snowy,Yes,14204.0,Yes
+374,Hampta Pass,Himachal Himalayas,Spring,27.3,4318,4,Moderate,46,20.5,Average,Low,88.0,2.4,10,Windy,Yes,8825.0,Yes
+375,Everest Base Camp (India route prep),Nepal Himalayas,Spring,118.2,5503,12,Extreme,18,20.4,Poor,Medium,62.0,3.8,8,Rainy,Yes,23485.0,No
+376,Kang Yatse,Ladakh Himalayas,Spring,76.8,6325,10,Extreme,24,24.6,Poor,Medium,63.0,5.5,4,,No,130605.51067017355,No
+377,Hampta Pass,Himachal Himalayas,Monsoon,24.5,4281,3,Moderate,23,21.5,Poor,Medium,81.0,0.1,3,Foggy,No,10411.0,No
+378,Tadiandamol,Western Ghats (Karnataka),Spring,14.3,1681,2,Easy,46,16.4,,High,61.0,2.5,8,Windy,Yes,7882.0,Yes
+379,Valley of Flowers,Uttarakhand Himalayas,Monsoon,43.1,3476,6,Easy,27,29.6,Average,Low,76.0,6.6,6,Clear,No,13059.0,Yes
+380,Kedarkantha,Uttarakhand Himalayas,Autumn,20.4,4108,3,Moderate,26,23.6,,Medium,79.0,1.6,6,Clear,Yes,10078.0,Yes
+381,Kedarkantha,Uttarakhand Himalayas,Winter,17.9,3948,3,Moderate,50,26.8,Good,High,62.0,1.0,7,Clear,Yes,8114.0,Yes
+382,Everest Base Camp (India route prep),Nepal Himalayas,Winter,130.7,5115,15,Extreme,37,23.9,Poor,Medium,80.0,4.5,13,,No,27734.0,No
+383,Chadar Trek,Ladakh Himalayas,Autumn,60.2,3546,10,Extreme,25,23.2,Good,Medium,77.0,3.9,7,Windy,Yes,19709.0,Yes
+384,Triund,Himachal Himalayas,Winter,10.4,2735,1,Easy,19,24.0,Average,High,79.0,0.0,6,Clear,No,13599.0,Yes
+385,Goecha La,Sikkim Himalayas,Autumn,93.9,5077,10,Difficult,44,28.2,Average,Medium,66.0,3.7,4,Windy,No,19795.0,Yes
+386,Dzukou Valley,Northeast (Nagaland-Manipur),Monsoon,14.8,2522,2,Moderate,40,28.0,Average,Medium,81.0,2.0,7,Clear,Yes,11527.0,Yes
+387,Everest Base Camp (India route prep),Nepal Himalayas,Monsoon,136.2,5445,15,Extreme,41,20.7,Poor,Low,59.0,0.5,5,Clear,No,26834.0,No
+388,Pin Parvati Pass,Himachal Himalayas,Autumn,119.0,5608,15,Extreme,35,,Average,Medium,81.0,5.4,6,Rainy,Yes,29588.0,No
+389,Har Ki Dun,Uttarakhand Himalayas,Winter,48.6,3798,6,Moderate,41,25.3,Average,High,68.0,4.9,5,Rainy,Yes,12522.0,Yes
+390,Rajmachi,Western Ghats (Maharashtra),Summer,15.1,982,2,Easy,20,27.9,Poor,Medium,61.0,1.0,9,Rainy,Yes,14450.0,Yes
+391,Sandakphu,West Bengal Himalayas,Summer,33.0,3593,4,Moderate,39,27.0,Poor,High,75.0,4.6,8,Windy,Yes,13685.0,Yes
+392,Valley of Flowers,Uttarakhand Himalayas,Spring,48.2,3840,6,Easy,27,22.7,,Low,67.0,3.6,7,Clear,Yes,11141.0,No
+393,Sandakphu,West Bengal Himalayas,Winter,25.6,3784,3,Moderate,19,22.4,Poor,Medium,77.0,0.1,9,Clear,No,,No
+394,Kang Yatse,Ladakh Himalayas,Monsoon,69.5,5920,7,Extreme,35,25.6,Poor,Medium,56.0,5.7,10,Snowy,No,20302.0,No
+395,Kedarkantha,Uttarakhand Himalayas,Winter,21.4,3763,2,Moderate,18,24.6,Poor,Medium,71.0,1.7,5,,Yes,12101.0,Yes
+396,Pin Parvati Pass,Himachal Himalayas,Spring,122.5,5023,19,Extreme,32,24.7,Good,Medium,56.0,1.5,5,Windy,No,24684.0,Yes
+397,Tadiandamol,Western Ghats (Karnataka),Autumn,9.6,1836,1,Easy,36,27.2,Poor,High,,0.7,4,Clear,Yes,8504.0,Yes
+398,Hampta Pass,Himachal Himalayas,Spring,31.1,3865,3,Moderate,31,29.8,Poor,Low,90.0,0.2,11,Snowy,Yes,8747.0,No
+399,Pin Parvati Pass,Himachal Himalayas,Summer,106.4,5243,11,Extreme,33,22.8,Average,High,86.0,0.7,6,Snowy,Yes,26649.0,Yes
+400,Kang Yatse,Ladakh Himalayas,Summer,61.6,5769,10,Extreme,38,22.2,Poor,Low,56.0,2.4,6,Clear,No,15630.0,No
+401,Bhrigu Lake,Himachal Himalayas,Autumn,19.8,4014,2,Moderate,27,26.6,Average,High,65.0,1.9,9,Windy,Yes,14496.0,Yes
+402,Tadiandamol,Western Ghats (Karnataka),Summer,9.4,1737,1,Easy,23,23.1,Poor,Medium,77.0,0.6,6,Clear,Yes,8915.0,Yes
+403,Goecha La,Sikkim Himalayas,Summer,101.3,5093,10,Difficult,33,17.1,Poor,High,80.0,0.5,7,Windy,No,21441.0,No
+404,Kedarkantha,Uttarakhand Himalayas,Spring,19.5,3569,2,Moderate,45,20.2,Poor,Low,64.0,4.9,5,Rainy,Yes,9108.0,No
+405,Triund,Himachal Himalayas,Monsoon,8.5,3107,1,Easy,20,23.4,Poor,Low,86.0,1.0,4,Foggy,Yes,10122.0,No
+406,Nag Tibba,Uttarakhand Himalayas,Autumn,15.6,2840,2,Easy,25,22.7,Good,High,63.0,3.7,9,Snowy,Yes,9219.0,Yes
+407,Kalsubai,Western Ghats (Maharashtra),Summer,5.1,1559,1,Easy,32,19.5,Poor,Low,82.0,4.5,7,Rainy,Yes,11779.0,No
+408,Kedarkantha,Uttarakhand Himalayas,Summer,23.8,3533,3,Moderate,18,23.2,Poor,Medium,78.0,0.6,10,Clear,Yes,11254.0,Yes
+409,Valley of Flowers,Uttarakhand Himalayas,Winter,40.3,3601,6,Easy,38,18.1,Poor,High,76.0,1.9,9,Rainy,Yes,12724.0,Yes
+410,Sandakphu,West Bengal Himalayas,Summer,29.2,3688,3,Moderate,43,24.7,Average,High,97.0,2.2,10,Clear,No,12123.0,Yes
+411,Roopkund,Uttarakhand Himalayas,Monsoon,47.5,4883,7,Difficult,30,,Good,Medium,98.0,1.3,8,,Yes,12821.0,No
+412,Dzukou Valley,Northeast (Nagaland-Manipur),Summer,13.8,2420,1,Moderate,21,22.1,Poor,Medium,80.0,0.1,9,Rainy,No,12147.0,No
+413,Tadiandamol,Western Ghats (Karnataka),Autumn,10.6,1647,2,Easy,12,22.6,,Medium,68.0,0.2,5,Snowy,Yes,5272.0,Yes
+414,Bhrigu Lake,Himachal Himalayas,Autumn,17.5,4527,2,Moderate,55,22.4,Average,Medium,67.0,0.3,8,Windy,No,9486.0,Yes
+415,Roopkund,Uttarakhand Himalayas,Summer,48.2,5405,8,Difficult,37,28.6,Poor,Low,74.0,5.3,6,Rainy,Yes,11555.0,No
+416,Tadiandamol,Western Ghats (Karnataka),Monsoon,10.5,1667,1,Easy,28,18.8,Poor,Medium,69.0,0.5,8,Clear,Yes,9762.0,Yes
+417,Goecha La,Sikkim Himalayas,Winter,105.9,5134,14,Difficult,22,19.9,Average,Low,82.0,2.1,5,,Yes,24705.0,No
+418,Pin Parvati Pass,Himachal Himalayas,Spring,105.3,5408,11,Extreme,12,22.9,Poor,Low,,1.0,7,Foggy,No,21289.0,No
+419,Pin Parvati Pass,Himachal Himalayas,Autumn,116.7,5087,17,Extreme,26,24.0,Poor,Low,65.0,2.4,6,Snowy,No,22757.0,No
+420,Markha Valley,Ladakh Himalayas,Winter,63.6,5335,7,Difficult,35,17.6,Poor,Medium,59.0,1.2,9,Windy,No,12855.0,No
+421,Rajmachi,Western Ghats (Maharashtra),Summer,13.6,915,2,Easy,17,21.4,Poor,Low,67.0,0.4,5,Rainy,No,3691.0,Yes
+422,Kedarkantha,Uttarakhand Himalayas,Summer,21.1,3807,2,Moderate,30,23.4,Average,Medium,54.0,1.5,9,Clear,Yes,9948.0,Yes
+423,Sandakphu,West Bengal Himalayas,Monsoon,33.2,3657,4,Moderate,24,26.9,Average,High,72.0,2.0,3,,No,11160.0,Yes
+424,Roopkund,Uttarakhand Himalayas,Summer,69.1,5401,9,Difficult,21,17.6,Average,Low,66.0,2.1,6,Windy,No,17680.0,No
+425,Kalsubai,Western Ghats (Maharashtra),Monsoon,4.8,1583,1,Easy,34,25.1,Poor,Medium,70.0,0.1,1,Clear,No,7929.0,Yes
+426,Nag Tibba,Uttarakhand Himalayas,Winter,17.7,2908,3,Easy,32,28.1,Poor,Medium,72.0,1.6,8,Rainy,No,9982.0,No
+427,Pin Parvati Pass,Himachal Himalayas,Autumn,104.3,5225,17,Extreme,34,24.9,Poor,High,65.0,1.4,5,Clear,Yes,25271.0,No
+428,Kudremukh,Western Ghats (Karnataka),Autumn,20.6,1911,3,Moderate,28,26.6,Poor,Low,50.0,0.9,7,Clear,Yes,13697.0,Yes
+429,Har Ki Dun,Uttarakhand Himalayas,Summer,44.9,3547,6,Moderate,30,23.3,Poor,Low,70.0,5.1,5,Foggy,Yes,12673.0,No
+430,Roopkund,Uttarakhand Himalayas,Autumn,57.2,4959,7,Difficult,37,18.3,Poor,High,64.0,3.8,7,Snowy,No,13836.0,Yes
+431,Valley of Flowers,Uttarakhand Himalayas,Monsoon,34.3,3471,4,Easy,31,23.5,Poor,Medium,67.0,1.9,9,Clear,No,11771.0,Yes
+432,Rajmachi,Western Ghats (Maharashtra),Autumn,12.0,899,1,Easy,12,26.4,Average,Medium,52.0,2.6,7,Foggy,No,9798.0,Yes
+433,Triund,Himachal Himalayas,Monsoon,9.3,2786,1,Easy,37,21.5,Poor,High,72.0,0.5,7,Snowy,Yes,12637.0,Yes
+434,Kang Yatse,Ladakh Himalayas,Autumn,78.4,6621,8,Extreme,30,25.2,Average,Medium,75.0,8.2,11,Clear,Yes,21348.0,No
+435,Pin Parvati Pass,Himachal Himalayas,Monsoon,102.6,5581,11,Extreme,21,22.1,,High,51.0,0.1,9,Clear,Yes,23403.0,No
+436,Everest Base Camp (India route prep),Nepal Himalayas,Winter,129.7,5668,14,Extreme,42,21.2,Poor,Low,65.0,,9,Snowy,Yes,24256.0,No
+437,Sandakphu,West Bengal Himalayas,Winter,34.0,3462,4,Moderate,18,15.9,Average,Low,64.0,0.9,3,Snowy,Yes,15778.0,No
+438,Kedarkantha,Uttarakhand Himalayas,Spring,18.7,3658,3,Moderate,42,26.7,Average,High,76.0,1.7,7,Rainy,Yes,14579.0,Yes
+439,Kudremukh,Western Ghats (Karnataka),Monsoon,17.6,1921,2,Moderate,49,23.2,Poor,Medium,77.0,3.3,5,Clear,No,17783.0,No
+440,Valley of Flowers,Uttarakhand Himalayas,Monsoon,45.1,3735,5,Easy,33,25.3,Poor,Low,79.0,0.3,8,Clear,Yes,16477.0,Yes
+441,Dzukou Valley,Northeast (Nagaland-Manipur),Winter,15.0,2540,2,Moderate,15,15.5,Poor,High,65.0,2.3,12,Foggy,Yes,13073.0,Yes
+442,Hampta Pass,Himachal Himalayas,Winter,29.0,4328,4,Moderate,31,,Poor,High,62.0,0.6,9,Clear,Yes,9476.0,Yes
+443,Goecha La,Sikkim Himalayas,Summer,82.5,5168,9,Difficult,42,24.9,Good,Low,70.0,7.7,4,Rainy,Yes,18500.0,No
+444,Sandakphu,West Bengal Himalayas,Spring,36.4,3841,6,Moderate,29,25.0,Average,High,88.0,0.1,6,Foggy,No,13524.0,Yes
+445,Bhrigu Lake,Himachal Himalayas,Autumn,20.6,4156,3,Moderate,45,25.0,Average,High,83.0,0.9,7,Foggy,Yes,12183.0,Yes
+446,Kedarkantha,Uttarakhand Himalayas,Summer,20.6,3901,2,Moderate,34,29.0,Poor,High,56.0,3.5,9,Clear,Yes,6698.0,Yes
+447,Sandakphu,West Bengal Himalayas,Spring,33.8,3370,5,Moderate,27,24.7,,Medium,63.0,0.9,6,Clear,Yes,11416.0,Yes
+448,Hampta Pass,Himachal Himalayas,Summer,25.3,4204,3,Moderate,16,18.2,Good,Low,75.0,1.5,7,Rainy,Yes,9876.0,Yes
+449,Chadar Trek,Ladakh Himalayas,Spring,54.6,3187,6,Extreme,35,22.0,Poor,Medium,76.0,2.1,5,Clear,No,17540.0,No
+450,Tadiandamol,Western Ghats (Karnataka),Summer,12.7,1891,2,Easy,37,20.2,Average,Medium,50.0,2.1,5,Clear,Yes,15034.0,Yes
+451,Pin Parvati Pass,Himachal Himalayas,Autumn,119.2,5567,18,Extreme,43,17.4,Average,Medium,64.0,0.8,7,Snowy,Yes,24197.0,No
+452,Kalsubai,Western Ghats (Maharashtra),Winter,4.9,1690,1,Easy,23,21.5,Average,Medium,75.0,1.2,10,Windy,Yes,8438.0,Yes
+453,Bhrigu Lake,Himachal Himalayas,Summer,21.4,4078,2,Moderate,44,28.0,Average,High,83.0,0.2,10,Rainy,Yes,11334.0,Yes
+454,Har Ki Dun,Uttarakhand Himalayas,Monsoon,44.6,3587,7,Moderate,23,18.2,Poor,High,63.0,8.4,5,Clear,No,14723.0,Yes
+455,Har Ki Dun,Uttarakhand Himalayas,Autumn,38.8,3454,5,Moderate,33,26.8,Average,Medium,64.0,2.5,7,Windy,No,15497.0,Yes
+456,Tadiandamol,Western Ghats (Karnataka),Spring,11.0,1649,2,Easy,32,23.5,Average,Medium,65.0,0.5,6,Clear,No,10529.0,Yes
+457,Pin Parvati Pass,Himachal Himalayas,Autumn,121.5,5295,20,Extreme,38,25.0,Average,High,82.0,4.8,6,Snowy,No,29322.0,No
+458,Sandakphu,West Bengal Himalayas,Spring,29.4,3653,4,Moderate,14,22.8,Average,High,83.0,10.2,5,Rainy,Yes,9085.0,Yes
+459,Triund,Himachal Himalayas,Summer,8.7,2934,1,Easy,17,26.1,Good,Low,67.0,0.4,6,Clear,Yes,15009.0,Yes
+460,Goecha La,Sikkim Himalayas,Winter,106.4,5280,15,Difficult,31,27.9,Good,Medium,78.0,4.5,9,Foggy,Yes,21788.0,Yes
+461,Kalsubai,Western Ghats (Maharashtra),Autumn,7.1,1623,1,Easy,31,22.1,Average,Low,89.0,1.1,3,Rainy,Yes,8475.0,Yes
+462,Everest Base Camp (India route prep),Nepal Himalayas,Winter,152.3,5368,18,Extreme,30,21.0,Poor,High,73.0,0.4,4,Clear,Yes,31524.0,Yes
+463,Bhrigu Lake,Himachal Himalayas,Monsoon,18.7,4438,3,Moderate,27,24.4,Average,Medium,,0.9,8,Clear,Yes,9176.0,Yes
+464,Everest Base Camp (India route prep),Nepal Himalayas,Winter,99.2,5706,10,Extreme,22,17.5,Average,Low,66.0,0.7,7,Rainy,Yes,22325.0,No
+465,Goecha La,Sikkim Himalayas,Winter,78.7,4754,8,Difficult,32,21.4,Good,Low,80.0,1.8,8,Rainy,No,20534.0,No
+466,Valley of Flowers,Uttarakhand Himalayas,Monsoon,38.9,3173,5,Easy,27,25.6,Average,Medium,71.0,4.3,10,Snowy,Yes,9520.0,Yes
+467,Pin Parvati Pass,Himachal Himalayas,Autumn,106.4,5460,12,Extreme,36,21.5,Average,High,84.0,0.3,7,Windy,No,21794.0,Yes
+468,Goecha La,Sikkim Himalayas,Monsoon,90.1,5159,9,Difficult,30,21.6,Average,High,88.0,1.0,2,Foggy,No,22708.0,Yes
+469,Triund,Himachal Himalayas,Spring,8.5,3046,1,Easy,15,23.9,Poor,Low,68.0,2.4,9,Rainy,Yes,9027.0,No
+470,Har Ki Dun,Uttarakhand Himalayas,Winter,51.5,3576,7,Moderate,29,15.0,Average,Medium,62.0,1.4,11,Windy,Yes,17609.0,Yes
+471,Sandakphu,West Bengal Himalayas,Winter,31.8,3441,3,Moderate,29,21.6,Average,Low,58.0,0.9,6,Windy,No,12924.0,No
+472,Markha Valley,Ladakh Himalayas,Winter,75.7,5113,8,Difficult,14,21.1,Good,Low,82.0,0.7,5,,No,17801.0,No
+473,Sandakphu,West Bengal Himalayas,Winter,35.0,3407,5,Moderate,15,16.5,Average,Low,73.0,,9,Snowy,No,14725.0,No
+474,Bhrigu Lake,Himachal Himalayas,Summer,19.4,3937,3,Moderate,34,16.5,Average,High,78.0,0.4,9,Clear,Yes,12372.0,Yes
+475,Nag Tibba,Uttarakhand Himalayas,Summer,11.3,2853,1,Easy,49,22.4,Poor,Medium,64.0,3.0,10,Windy,Yes,,Yes
+476,Goecha La,Sikkim Himalayas,Autumn,110.0,5174,13,Difficult,29,23.7,Poor,Medium,86.0,0.7,7,Windy,Yes,30493.0,No
+477,Roopkund,Uttarakhand Himalayas,Autumn,55.7,4663,8,Difficult,40,21.6,Poor,Low,76.0,2.9,2,Snowy,Yes,15390.0,No
+478,Triund,Himachal Himalayas,Winter,9.2,2714,1,Easy,43,23.2,Good,Low,,1.9,5,Clear,No,5906.0,Yes
+479,Rajmachi,Western Ghats (Maharashtra),Winter,14.5,887,2,Easy,34,29.9,Poor,Low,71.0,2.1,8,Snowy,No,14361.0,Yes
+480,Goecha La,Sikkim Himalayas,Winter,78.4,4831,12,Difficult,30,25.0,Poor,High,69.0,2.7,8,Clear,No,18805.0,No
+481,Valley of Flowers,Uttarakhand Himalayas,Winter,34.7,3533,4,Easy,25,20.9,Average,Medium,72.0,2.8,5,Clear,Yes,15945.0,Yes
+482,Kedarkantha,Uttarakhand Himalayas,Autumn,21.8,3865,4,Moderate,24,26.3,Poor,High,85.0,0.3,10,Clear,Yes,11885.0,Yes
+483,Chadar Trek,Ladakh Himalayas,Autumn,61.5,3385,6,Extreme,40,23.4,Poor,Medium,65.0,0.5,9,Rainy,No,19659.0,No
+484,Kedarkantha,Uttarakhand Himalayas,Winter,19.7,3848,3,Moderate,32,28.7,Poor,High,93.0,0.5,14,Snowy,Yes,10212.0,Yes
+485,Tadiandamol,Western Ghats (Karnataka),Monsoon,12.5,1675,2,Easy,13,20.1,Poor,Medium,76.0,2.4,8,Windy,No,12023.0,Yes
+486,Har Ki Dun,Uttarakhand Himalayas,Summer,47.2,3506,7,Moderate,36,26.9,Average,Medium,83.0,4.4,7,Clear,No,16050.0,Yes
+487,Sandakphu,West Bengal Himalayas,Spring,38.8,3492,5,Moderate,26,19.5,,Medium,88.0,3.2,6,Snowy,Yes,12771.0,Yes
+488,Valley of Flowers,Uttarakhand Himalayas,Spring,41.5,3966,6,Easy,27,15.1,Poor,Low,74.0,0.7,9,Clear,Yes,14639.0,No
+489,Har Ki Dun,Uttarakhand Himalayas,Monsoon,43.4,3445,5,Moderate,32,27.4,Average,Medium,72.0,2.0,6,Windy,Yes,12633.0,Yes
+490,Kedarkantha,Uttarakhand Himalayas,Winter,20.8,4167,3,Moderate,34,26.7,Poor,High,56.0,1.4,10,Foggy,Yes,13182.0,Yes
+491,Sandakphu,West Bengal Himalayas,Winter,31.5,3950,4,Moderate,34,24.1,Poor,High,57.0,1.7,6,Clear,Yes,11115.0,Yes
+492,Sandakphu,West Bengal Himalayas,Winter,29.0,3651,3,Moderate,32,21.9,Poor,Low,84.0,0.5,6,Windy,Yes,12124.0,No
+493,Tadiandamol,Western Ghats (Karnataka),Winter,12.8,1683,1,Easy,14,27.0,Average,Medium,68.0,1.9,6,Clear,No,16803.0,Yes
+494,Markha Valley,Ladakh Himalayas,Monsoon,80.6,5164,11,Difficult,23,22.7,Average,High,67.0,3.0,6,Snowy,Yes,21302.0,Yes
+495,Nag Tibba,Uttarakhand Himalayas,Summer,14.9,2758,2,Easy,25,15.6,Average,Medium,69.0,0.1,3,Clear,Yes,8302.0,Yes
+496,Goecha La,Sikkim Himalayas,Autumn,104.4,5359,16,Difficult,19,27.8,Poor,High,70.0,1.3,3,Clear,Yes,24991.0,No
+497,Dzukou Valley,Northeast (Nagaland-Manipur),Winter,13.4,2494,2,Moderate,25,22.9,Average,Medium,73.0,0.7,8,Snowy,Yes,9043.0,No
+498,Kang Yatse,Ladakh Himalayas,Autumn,64.1,6378,8,Extreme,38,15.0,Poor,Medium,,0.2,8,Rainy,No,16030.0,No
+499,Kudremukh,Western Ghats (Karnataka),Monsoon,17.4,1910,3,Moderate,31,16.8,Poor,Medium,82.0,0.7,12,Clear,Yes,12228.0,Yes
+500,Tadiandamol,Western Ghats (Karnataka),Autumn,9.6,1836,1,Easy,36,27.2,Poor,High,,0.7,4,Clear,Yes,8504.0,Yes
+501,Har Ki Dun,Uttarakhand Himalayas,Winter,45.1,3302,5,Moderate,41,24.1,Average,Medium,63.0,0.5,4,Rainy,No,15597.0,No
+502,Kedarkantha,Uttarakhand Himalayas,Autumn,17.1,3678,3,Moderate,49,25.2,Good,High,72.0,3.4,4,Clear,Yes,11130.0,Yes
+503,Roopkund,Uttarakhand Himalayas,Summer,52.0,5167,7,Difficult,13,27.8,Average,Low,77.0,1.2,12,Rainy,Yes,12245.0,No
+504,Tadiandamol,Western Ghats (Karnataka),Winter,11.1,1607,1,Easy,29,20.6,Average,Low,63.0,1.9,6,Snowy,No,12115.0,No
+505,Markha Valley,Ladakh Himalayas,Monsoon,66.8,5136,7,Difficult,12,26.6,Average,High,56.0,0.4,4,Clear,No,15850.0,Yes
+506,Triund,Himachal Himalayas,Monsoon,7.8,2786,1,Easy,20,15.0,Average,Low,69.0,1.9,3,,Yes,4053.0,Yes
+507,Roopkund,Uttarakhand Himalayas,Monsoon,44.3,5166,6,Difficult,37,23.9,Poor,High,64.0,1.4,5,Windy,No,13338.0,Yes
+508,Kudremukh,Western Ghats (Karnataka),Winter,22.9,1853,4,Moderate,55,23.2,Good,Low,76.0,0.4,9,Windy,Yes,12133.0,Yes
